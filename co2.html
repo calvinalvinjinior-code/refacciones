@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Catálogo de Componentes Ópticos</title>
+  <style>
+    body {
+      font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+      margin: 0;
+      background: linear-gradient(to right, #eef2f3, #d9e4ec);
+      color: #333;
+    }
+
+    header {
+      display: block;
+      text-align: center;
+      padding: 20px;
+      background: linear-gradient(to right, #0061ff, #60efff);
+      color: #fff;
+      font-size: 1.8rem;
+      font-weight: bold;
+      letter-spacing: 1px;
+      box-shadow: 0 3px 8px rgba(0,0,0,0.2);
+    }
+
+    .container {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 20px;
+      padding: 20px;
+      max-width: 1200px;
+      margin: auto;
+    }
+
+    .left-panel {
+      flex: 1;
+      min-width: 240px;
+      background: #fff;
+      padding: 15px;
+      border-radius: 12px;
+      box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+      height: fit-content;
+    }
+
+    .left-panel label {
+      display: block;
+      font-size: 1rem;
+      padding: 12px;
+      margin-bottom: 10px;
+      background: #f9fafc;
+      border-radius: 8px;
+      cursor: pointer;
+      transition: all 0.3s ease;
+    }
+
+    .left-panel label:hover {
+      background: #dff6ff;
+      transform: translateX(6px);
+      font-weight: bold;
+    }
+
+    .right-panel {
+      flex: 2;
+      min-width: 280px;
+      background: #fff;
+      padding: 20px;
+      border-radius: 12px;
+      box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+      text-align: center;
+    }
+
+    .right-panel img {
+      max-width: 260px;
+      max-height: 220px;
+      border-radius: 10px;
+      margin-bottom: 15px;
+      object-fit: contain;
+      box-shadow: 0 3px 6px rgba(0,0,0,0.2);
+      transition: transform 0.3s ease, opacity 0.3s ease;
+    }
+
+    .right-panel img:hover {
+      transform: scale(1.05);
+      opacity: 0.95;
+    }
+
+    #signoDescripcion {
+      font-size: 1rem;
+      padding: 12px;
+      line-height: 1.6;
+      background: #f3f6fa;
+      border-radius: 10px;
+      text-align: left;
+    }
+
+    @media (max-width: 768px) {
+      .container {
+        flex-direction: column;
+      }
+
+      .right-panel img {
+        max-width: 200px;
+        max-height: 180px;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <header>📘 Catálogo de Componentes Ópticos</header>
+
+  <div class="container">
+    <div class="left-panel">
+      <label onmouseover="res1()">🔶 Lente ámbar 19.05mm 63.5FL</label>
+      <label onmouseover="res2()">🔷 Lente reflector primer espejo 25mm LASER CO2</label>
+      <label onmouseover="res3()">🪞 Espejo 25x3mm</label>
+    </div>
+
+    <div class="right-panel">
+      <img id="imagen" src="10.jpg" alt="Imagen del producto">
+      <div id="signoDescripcion">Pasa el cursor sobre un producto para ver su descripción.</div>
+    </div>
+  </div>
+
+  <script>
+    let descripcion = document.getElementById('signoDescripcion');
+    let imagen = document.getElementById('imagen');
+
+    function res1() {
+      descripcion.innerText = "🔶 Lente ámbar de 19.05mm con longitud focal de 63.5mm, ideal para sistemas ópticos de precisión.";
+      imagen.src = "10.jpg";
+    }
+
+    function res2() {
+      descripcion.innerText = "🔷 Lente reflector de primer espejo de 25mm para sistemas láser CO2. Alta reflectividad y durabilidad.";
+      imagen.src = "11.png";
+    }
+
+    function res3() {
+      descripcion.innerText = "🪞 Espejo de 25x3mm compatible con múltiples sistemas ópticos. Superficie pulida de alta calidad.";
+      imagen.src = "12.png";
+    }
+  </script>
+
+</body>
+</html>

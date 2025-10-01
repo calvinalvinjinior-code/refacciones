@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Catálogo de Lentes Ópticos y Boquillas</title>
+  <style>
+    body {
+      font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+      margin: 0;
+      background: linear-gradient(to right, #f4f7fa, #e9eff5);
+      color: #333;
+    }
+
+    header {
+      display: block;
+      text-align: center;
+      padding: 20px;
+      background: #004e92;
+      background: linear-gradient(to right, #004e92, #000428);
+      color: #fff;
+      font-size: 1.8rem;
+      font-weight: bold;
+      letter-spacing: 1px;
+      box-shadow: 0 3px 8px rgba(0,0,0,0.2);
+    }
+
+    .container {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 20px;
+      padding: 20px;
+      max-width: 1200px;
+      margin: auto;
+    }
+
+    .left-panel {
+      flex: 1;
+      min-width: 240px;
+      background: #fff;
+      padding: 15px;
+      border-radius: 12px;
+      box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+      height: fit-content;
+    }
+
+    .left-panel label {
+      display: block;
+      font-size: 1rem;
+      padding: 12px;
+      margin-bottom: 10px;
+      background: #f9fafc;
+      border-radius: 8px;
+      cursor: pointer;
+      transition: all 0.3s ease;
+    }
+
+    .left-panel label:hover {
+      background: #dff6ff;
+      transform: translateX(6px);
+      font-weight: bold;
+    }
+
+    .right-panel {
+      flex: 2;
+      min-width: 280px;
+      background: #fff;
+      padding: 20px;
+      border-radius: 12px;
+      box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+      text-align: center;
+    }
+
+    .right-panel img {
+      max-width: 260px;
+      max-height: 220px;
+      border-radius: 10px;
+      margin-bottom: 15px;
+      object-fit: contain;
+      box-shadow: 0 3px 6px rgba(0,0,0,0.2);
+      transition: transform 0.3s ease, opacity 0.3s ease;
+    }
+
+    .right-panel img:hover {
+      transform: scale(1.05);
+      opacity: 0.95;
+    }
+
+    #signoDescripcion {
+      font-size: 1rem;
+      padding: 12px;
+      line-height: 1.6;
+      background: #f3f6fa;
+      border-radius: 10px;
+      text-align: left;
+    }
+
+    @media (max-width: 768px) {
+      .container {
+        flex-direction: column;
+      }
+
+      .right-panel img {
+        max-width: 200px;
+        max-height: 180px;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <header>📘 Catálogo de Lentes Ópticos y Boquillas</header>
+
+  <div class="container">
+    <div class="left-panel">
+      <label onmouseover="res1()">🔶 Lente protector D20×2mm</label>
+      <label onmouseover="res2()">🔷 Lente de enfoque D20×F150</label>
+      <label onmouseover="res3()">🔷 Boquillas soldadoras (sin aporte)</label>
+  
+    </div>
+
+    <div class="right-panel">
+      <img id="imagen" src="6.jpeg" alt="Imagen del producto">
+      <div id="signoDescripcion">Pasa el cursor sobre un producto para ver su descripción.</div>
+    </div>
+  </div>
+
+  <script>
+    let descripcion = document.getElementById('signoDescripcion');
+    let imagen = document.getElementById('imagen');
+
+    function res1() {
+      descripcion.innerText = "🔶 Lente protector D20×2mm: Protege los componentes ópticos contra polvo y salpicaduras. Alta resistencia.";
+      imagen.src = "6.jpeg";
+    }
+
+    function res2() {
+      descripcion.innerText = "🔷 Lente de enfoque D20×F150: Ideal para sistemas láser de corte y grabado. Precisión focal de 150mm.";
+      imagen.src = "7.png";
+    }
+
+    function res3() {
+      descripcion.innerText = "🔷Boquilla soldadora ángulo interno sin aporte |  Boquilla soldadora ángulo externo sin aporte | Boquilla soldadora ángulo plano sin aporte |  Boquilla soldadora SGD corte.";
+      imagen.src = "8.jpg";
+    }
+   
+  </script>
+
+</body>
+</html>
+

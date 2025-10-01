@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>⚙️ Refacciones Interactivas</title>
+  <style>
+    body {
+      font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+      margin: 0;
+      background: linear-gradient(to right, #f4f6f9, #e3eaf2);
+      color: #333;
+    }
+
+    h1 {
+      text-align: center;
+      padding: 20px;
+      background: #005f73;
+      color: #fff;
+      font-size: 2rem;
+      letter-spacing: 1px;
+      box-shadow: 0 2px 6px rgba(0,0,0,0.2);
+    }
+
+    .container {
+      display: flex;
+      flex-wrap: wrap;
+      padding: 20px;
+      gap: 20px;
+    }
+
+    .left-panel {
+      flex: 1;
+      min-width: 250px;
+      background: #fff;
+      padding: 15px;
+      border-radius: 12px;
+      box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+    }
+
+    .left-panel label {
+      display: block;
+      font-size: 1rem;
+      padding: 12px;
+      margin-bottom: 8px;
+      background: #f9fafb;
+      border-radius: 8px;
+      cursor: pointer;
+      transition: all 0.3s ease;
+    }
+
+    .left-panel label:hover {
+      background: #e0f7fa;
+      transform: translateX(5px);
+    }
+
+    .right-panel {
+      flex: 2;
+      min-width: 280px;
+      text-align: center;
+      background: #fff;
+      padding: 20px;
+      border-radius: 12px;
+      box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+    }
+
+    .right-panel img {
+      max-width: 280px;
+      max-height: 220px;
+      margin-bottom: 15px;
+      border-radius: 10px;
+      box-shadow: 0 2px 6px rgba(0,0,0,0.2);
+      object-fit: contain;
+    }
+
+    #signoDescripcion {
+      font-size: 1rem;
+      padding: 12px;
+      line-height: 1.5;
+      background: #f1f5f9;
+      border-radius: 10px;
+    }
+
+    @media (max-width: 768px) {
+      .container {
+        flex-direction: column;
+      }
+
+      .right-panel img {
+        max-width: 200px;
+        max-height: 180px;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <h1>⚙️ Refacciones Interactivas</h1>
+
+  <div class="container">
+    <div class="left-panel">
+      <label onmouseover="res1()">🔹 1490 / Protec glass Raytools 27.9mm x 4.1mm</label>
+      <label onmouseover="res2()">🔹 Protec glass D24.9 x 1.5 QBHT lente superior</label>
+      <label onmouseover="res3()">🔘 Anillo cerámico Raytools NL3041</label>
+      <label onmouseover="res4()">🔘 Boquilla sencilla 1.5 diá 32 (Raytools)</label>
+      <label onmouseover="res5()">🛠️ Boquilla doble 1.2 diá 32 (Raytools)</label>
+       <label onmouseover="res6()">Cable amplificador</label>
+    </div>
+
+    <div class="right-panel">
+      <img id="imagen" src="3.png" alt="Imagen del producto">
+      <div id="signoDescripcion">Pasa el cursor sobre un producto para ver más información.</div>
+    </div>
+  </div>
+
+  <script>
+    const descripcion = document.getElementById('signoDescripcion');
+    const imagen = document.getElementById('imagen');
+
+    function res1() {
+      descripcion.innerText = "🔧 Cristal de protección Raytools de 27.9mm x 4.1mm. Ideal para láser de corte de alta precisión.";
+      imagen.src = "3.png";
+    }
+
+    function res2() {
+      descripcion.innerText = "🔧 Lente superior QBHT de 24.9mm x 1.5mm, con alto rendimiento óptico para corte láser.";
+      imagen.src = "2.jpg";
+    }
+
+    function res3() {
+      descripcion.innerText = "Anillo cerámico Raytools NL3041. Aislante térmico de alta calidad para cabezales láser.";
+      imagen.src = "ani.jpeg";
+    }
+    function res4() {
+      descripcion.innerText = "Boquilla sencilla de 1.5mm de diámetro y 32mm de largo. Compatible con cabezales Raytools. Medidas disponibles 1.0, 1.2, 1.5, 2.0, 2.5, 3.0, 3.5, 4.0, 4.5";
+      imagen.src = "4.jpeg";
+    }
+
+    function res5() {
+      descripcion.innerText = "Boquilla doble de 1.2mm para cabezales Raytools. Mejora el flujo de gas y precisión  Medidas disponibles 1.0, 1.2, 1.5, 2.0, 2.5, 3.0, 3.5, 4.0, 4.5";
+      imagen.src = "5.png";
+    }
+     function res6() {
+      descripcion.innerText = "Cable amplificador";
+      imagen.src = "ca.jpeg";
+    }
+  </script>
+
+</body>
+</html>
